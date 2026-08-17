@@ -84,7 +84,7 @@ col1, col2 = st.columns([1, 1])
 
 with col1:
     st.header("1. Upload Media")
-    uploaded_file = st.file_uploader("Choose a video file...", type=["mp4", "mov", "avi", "mkv"])
+    uploaded_file = st.file_uploader("Choose a video file...", type=["mp4", "mov", "avi", "mkv","webm"])
     
     if uploaded_file is not None:
         # Create directories and save uploaded video file locally
